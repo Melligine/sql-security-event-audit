@@ -1,0 +1,5 @@
+*.dump
+*.backup
+.pgpass
+*.log
+.vscode/
