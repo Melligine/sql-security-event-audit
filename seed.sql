@@ -32,4 +32,6 @@ INSERT INTO security_events (user_id, source_ip, event_type, severity, detected_
   (4, '10.0.0.44',   'file_access',          'high',     '2024-09-04 11:20:00',  11000,  'success'),
   (5, '10.0.0.55',   'file_access',          'medium',   '2024-09-04 12:50:00',  4000,   'success'),
   (99, '203.0.113.7', 'login',               'critical', '2024-09-04 13:00:00',  2000,   'failure'),
-  (98, '203.0.113.8', 'privilege_escalation','critical', '2024-09-04 13:05:00',  1500,   'failure');
+  (98, '203.0.113.8', 'privilege_escalation','critical', '2024-09-04 13:05:00',  1500,   'failure'),
+  -- exact duplicate of row 1, for the duplicate audit to find:
+  (1, '10.0.0.11',   'login',                'low',      '2024-09-01 08:00:00',  1200,   'success');
