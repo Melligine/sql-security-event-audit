@@ -30,3 +30,4 @@ SQL Practice Project for auditing and data analytics on a fake security-event da
 Audit:
 
 - `audit_duplicates.sql` — exact duplicate event rows (all business columns identical)
+- `audit_nulls.sql` — NULL counts per column
