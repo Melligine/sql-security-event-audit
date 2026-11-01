@@ -23,7 +23,7 @@ SQL Practice Project for auditing and data analytics on a fake security-event da
 ## Files
 
 - `schema.sql` — table definitions. Safe to re-run (drops first).
-- `seed.sql` — the messy data
+- `seed.sql` — the messy data.
 
 ## Queries
 
@@ -32,3 +32,4 @@ Audit:
 - `audit_duplicates.sql` — exact duplicate event rows (all business columns identical)
 - `audit_nulls.sql` — NULL counts per column
 - `audit_orphans.sql` — user_ids referenced by events but absent from users
+- `audit_outliers.sql` — flags events with unusually large bytes_out (threshold-based)
