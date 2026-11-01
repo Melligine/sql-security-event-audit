@@ -1,12 +1,15 @@
 -- seed.sql
 -- Deliberately messy data: duplicates, NULLs, orphans, and extreme bytes_out values.
 
+TRUNCATE security_events, users RESTART IDENTITY;
+
 INSERT INTO users (user_id, username, department, created_at) VALUES
   (1, 'alice',  'engineering', '2022-01-10 09:00:00'),
   (2, 'bob',    'sales',       '2022-03-15 14:30:00'),
   (3, 'carol',  'finance',     '2021-11-02 08:15:00'),
   (4, 'dave',   'engineering', '2023-06-20 10:00:00'),
-  (5, 'eve',    'security',    '2024-02-01 16:45:00');
+  (5, 'eve',    'security',    '2024-02-01 16:45:00'),
+  (6, 'frank',  'it',          '2024-05-01 09:00:00');
 
 INSERT INTO security_events (user_id, source_ip, event_type, severity, detected_at, bytes_out, status) VALUES
   (1, '10.0.0.11',   'login',                'low',      '2024-09-01 08:00:00',  1200,   'success'),

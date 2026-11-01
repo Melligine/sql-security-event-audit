@@ -1,6 +1,6 @@
 # sql-security-event-audit
 
-SQL Practice Project for auditing and data analytics on a fake security-event dataset in which the data is deliberately messy. It contains things such as: duplicates, NULL values, orphan user references, and statistical outliers.
+SQL Practice Project for auditing on a fake security-event dataset in which the data is deliberately messy. It contains things such as: duplicates, NULL values, orphan user references, and statistical outliers.
 
 ## Schema
 
@@ -33,3 +33,4 @@ Audit:
 - `audit_nulls.sql` — NULL counts per column
 - `audit_orphans.sql` — user_ids referenced by events but absent from users
 - `audit_outliers.sql` — flags events with unusually large bytes_out (threshold-based)
+- `insights_no_activity_users.sql` — users with no recorded events
