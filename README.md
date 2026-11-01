@@ -31,3 +31,4 @@ Audit:
 
 - `audit_duplicates.sql` — exact duplicate event rows (all business columns identical)
 - `audit_nulls.sql` — NULL counts per column
+- `audit_orphans.sql` — user_ids referenced by events but absent from users
